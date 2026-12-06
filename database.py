@@ -86,7 +86,7 @@ class Database:
             self.connection = psycopg2.connect(**config.DB_CONFIG)
             return True
         except Exception as e:
-            print(f"Ошибка подключения к БД: {e}. Проверьте файл config.ini: host, port, name, user, password.")
+            print(f"Ошибка подключения к БД: {e}. Проверьте файл config.ini в корне проекта: host, port, name, user, password.")
             return False
     
     def disconnect(self):
