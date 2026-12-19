@@ -36,3 +36,16 @@
 - `order` — заказы (номер, дата, статус, клиент);
 - `order_item` — позиции заказа (товар, количество);
 - `user` — пользователи (роль, ФИО, логин).
+
+## Запуск PostgreSQL через Docker Compose
+
+### Предварительные требования
+- Docker Desktop (Linux containers)
+- Docker Compose v2
+
+### Запуск
+1. Скопировать `.env.example` в `.env` и указать пароль.
+2. Выполнить `docker compose up --build -d`.
+3. Для приложения: `config.ini` с `host=localhost, port=5433`.
+4. Проверить: `docker compose ps` и `docker compose logs`.
+5. Остановить: `docker compose stop`.
